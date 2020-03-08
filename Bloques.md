@@ -18,3 +18,5 @@ Creamos el bloque content = {% block content %}...{% endblock %} - Lo encontramo
 
 Son llamados y extendidos a las plantillas .html de cada una de las paginas. 
 
+Sin dudas el otro bloque creado importante es el de las urls el cual es llamado mediante {% url '...' %}
+
