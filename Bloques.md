@@ -12,5 +12,9 @@ Como lo hemos estado utilizando, creando bloques y extendiendolos en los archivo
 
 Hemos creado dinamicamente el header y el footer y también los títulos de las paginas.
 
-Creamos el bloque titulo = {% block title %}...{% endblock %} 
-Creamos el bloque content = {% block content %}...{% endblock %}
+Creamos el bloque titulo = {% block title %}...{% endblock %} - Lo encontramos en el body del archivo template.
+
+Creamos el bloque content = {% block content %}...{% endblock %} - Lo encontramos en el Head del archivo template.
+
+Son llamados y extendidos a las plantillas .html de cada una de las paginas. 
+
