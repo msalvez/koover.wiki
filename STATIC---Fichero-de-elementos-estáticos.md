@@ -11,7 +11,7 @@ Precisamente aquí en esta carpeta, es donde colocaremos todos los ficheros que 
 A nivel de nuestras plantillas de base plantilla.html, header-footer-log.html y header-footer-reg.html tendremos que cargar la dirección de la carpeta Static y esto lo realizamos con un bloque. 
 
 El bloque es el siguiente: 
-`{% upload static %}`
+`{% load static %}`
 Que en definitiva lo que hace es cargar la ruta de la carpeta **static**.
 
 Llamando posterior mente a los enlaces de manera dinámica dentro de nuestras plantillas base y esto lo realizamos con el siguiente bloque:
