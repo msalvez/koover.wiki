@@ -19,3 +19,19 @@ Lo que debo realizar entonces para poder crear la App Noticias es abrir la conso
 
 `python manage.py startapp Noticias` 
 
+Una vez allí vamos a cargar los campos que vamos a editar en cada una de nuestras noticias y vamos a definir los campos y sus tipos:
+
+* El primero es el titulo al que lo llamaremos en su nombre en inglés title.
+* El segundo campo es la descripción, lo llamaremos description.
+* El tercer campo es la imagen de la portada de la noticias, la llamaremos image.
+* El cuarto campo que es el que nos va a permitir realizar filtros por fecha, lo llamaremos created.
+* El quinto campo es el campo que nos mostrara la fecha de la actualización, uploaded.
+
+Estos campos representan las columnas en la base de datos y sus valores son los siguientes:
+
+*     title = models.CharField(max_length=200) -> Esto es un campo de texto y se definen los caracteres permitidos.
+*     description = models.TextField() -> Esto es un campo de area de texto > al texto.
+*     image = models.ImageField() -> Esto es un formato de imagen.
+*     created = models.TimeField(auto_now_add=True) -> Este es un campo de tipo fecha y hora que se crea de manera automática en el momento de la creación.
+*     uploaded = models.TimeField(auto_now=True) -> Este es el campo de tipo fecha y hora que se modifica cuando se detectan cambios en la noticias.
+
