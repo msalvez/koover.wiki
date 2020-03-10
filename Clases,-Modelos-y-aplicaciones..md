@@ -58,4 +58,11 @@ Una vez realizado este procedimiento lo que realizaremos será la actualización
 El comando a ejecutar es el siguiente: `python manage.py makemigrations noticias`
 Si todo sale correcto, estamos en condiciones de producir la migración. Esto lo haremos con el siguiente código: `python manage.py migrate noticias`
 
+Ahora se estaran preguntando para que hicimos todo esto, para poder comenzar de una vez por todas a registrar datos en nuestra base de datos. Como vamos a cargar los datos, lo vamos a realizar desde el dashboard propio de Django.
+Pero de donde salio el dashboard, el dashboard se crea con la instalación de Django e ingresando a la ruta /admin accedemos a su interfaz de acceso.
+
+Ahora como hacemos para poder entrar si nos pide un usuario y una contraseña que no tenemos ni idea cual es. Simple vamos a crear el superusuario administrador del dashboard.
+
+Vamos a tipear en la consola: `python manage.py createsuperuser`
+Allí designaremos el nombre del usuario
 
