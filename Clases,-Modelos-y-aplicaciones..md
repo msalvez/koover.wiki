@@ -38,6 +38,8 @@ Estos campos representan las columnas en la base de datos y sus valores son los 
 *     created = models.TimeField(auto_now_add=True) -> Este es un campo de tipo fecha y hora que se crea de manera automática en el momento de la creación.
 *     uploaded = models.TimeField(auto_now=True) -> Este es el campo de tipo fecha y hora que se modifica cuando se detectan cambios en la noticias.
 
+[Documentación para ver los otros tipos de datos.](https://docs.djangoproject.com/en/2.0/ref/models/fields/#field-types)
+
 Una vez establecido los modelos hay que cargar la aplicación Noticias en los settings.py
 
 `INSTALLED_APPS = [
