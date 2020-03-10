@@ -5,9 +5,10 @@
 Antes de comenzar a escribir las clases que definen a nuestros modelos hay que instalar un complemento, su nombre es Pillow y sirve para crear scripts y ayudarnos a interactuar con la base de datos de una manera muy simple y rápida. 
 
 Para instalar Pillow, luego de tener inicializado nuestro ambiente hay que tipear `pip install pillow` y presionar enter.
-Una vez realizado esto paso no nos debería otorgar ningún error simplemente generar un salto de linea en la consola de comandos y en nuestra raíz del directorio nos aparecera un nuevo archivo llamado models.py
+Una vez realizado este paso no nos debería otorgar ningún error, simplemente generar un salto de linea en la consola de comandos y en nuestra raíz del directorio nos aparecerá un nuevo archivo llamado models.py
 
 ¿Qué es un modelo?
+
 **Un modelo es la única y definitiva fuente de datos de nuestra información. Contiene los campos y comportamientos esenciales de los datos que vamos a guardar.**
 
 Ahora si tenemos todas las condiciones dadas como para poder empezar a crear una app y editar los modelos.
@@ -19,7 +20,9 @@ Lo que debo realizar entonces para poder crear la App Noticias es abrir la conso
 
 `python manage.py startapp Noticias` 
 
-Una vez allí vamos a cargar los campos que vamos a editar en cada una de nuestras noticias y vamos a definir los campos y sus tipos:
+Una vez allí vamos a cargar los campos que vamos a editar en cada una de nuestras noticias y vamos a definir los campos y sus tipos y donde aplicaremos este código, en el archivo models.py de nuestra carpeta noticias.
+
+Definimos los campos.
 
 * El primero es el titulo al que lo llamaremos en su nombre en inglés title.
 * El segundo campo es la descripción, lo llamaremos description.
@@ -34,4 +37,23 @@ Estos campos representan las columnas en la base de datos y sus valores son los 
 *     image = models.ImageField() -> Esto es un formato de imagen.
 *     created = models.TimeField(auto_now_add=True) -> Este es un campo de tipo fecha y hora que se crea de manera automática en el momento de la creación.
 *     uploaded = models.TimeField(auto_now=True) -> Este es el campo de tipo fecha y hora que se modifica cuando se detectan cambios en la noticias.
+
+Una vez establecido los modelos hay que cargar la aplicación Noticias en los settings.py
+
+`INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'core',
+    'noticias',
+]`
+
+Una vez realizado este procedimiento lo que realizaremos será la actualización de la migración para que se respalden los ficheros por si se produce algún error.
+
+El comando a ejecutar es el siguiente: `python manage.py makemigrations noticias`
+Si todo sale correcto, estamos en condiciones de producir la migración. Esto lo haremos con el siguiente código: `python manage.py migrate noticias`
+
 
