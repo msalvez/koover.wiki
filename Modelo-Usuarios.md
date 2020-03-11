@@ -35,6 +35,6 @@
 
 
 Glosario:
-Modelos: son las apps (core, noticias, usuarios, y otras a desarrollar)
-Vista(views): es a donde nos lleva la app con sus funciones
-Templates: es lo que la app nos va a mostrar
+* Modelos: son las apps (core, noticias, usuarios, y otras a desarrollar)
+* Vista(views): es a donde nos lleva la app con sus funciones
+* Templates: es lo que la app nos va a mostrar
