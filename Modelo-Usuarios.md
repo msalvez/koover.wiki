@@ -16,11 +16,10 @@
 * Se actualizó la ubicación de login.html, registro.html y perfil-backend2.html, ahora se encuentran en usuarios/templates/usuarios.
 
 * Se actualizaron templates con renderización de formularios mediante Django.
-"<form method="POST">
+
      {{ form.as_p }}
      {% csrf_token %}
-     <button type="submit">Ingresar</button>
- </form>"
+    
 
 * Se modificó el archivo urls.py
 
