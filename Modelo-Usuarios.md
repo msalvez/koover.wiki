@@ -1,6 +1,6 @@
 * Se creó modelo Usuarios con python manage.py startapp Usuarios
 
-* Se creó archivo llamado "formularios.py" generando clase FormularioDeRegistro tipo UserCreationForm con datos adicionales de Nombre y Apellido se le creó un id='registro', que mediante un method="POST" valida los datos del usuario y si no existe el usuario lo crea, si ya existe indica que el usuario ya existe.
+* Se creó archivo llamado "formularios.py" generando clase FormularioDeRegistro tipo UserCreationForm con datos adicionales de Nombre y Apellido se le creó un id='registro' siguiendo formas explicadas en [tutorial](https://simpleisbetterthancomplex.com/tutorial/2017/02/18/how-to-create-user-sign-up-view.html), que mediante un method="POST" valida los datos del usuario y si no existe el usuario lo crea, si ya existe indica que el usuario ya existe.
 
 * Se creó vista de registro(Formulario de registro), login, perfil y logout en views.py en Usuarios.
 
