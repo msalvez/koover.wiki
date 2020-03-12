@@ -1,3 +1,5 @@
+## Inicio del módulo
+
 * Se creó modelo Usuarios con python manage.py startapp Usuarios
 
 * Se creó archivo llamado "formularios.py" generando clase FormularioDeRegistro tipo UserCreationForm con datos adicionales de Nombre y Apellido se le creó un id='registro' siguiendo formas explicadas en [tutorial](https://simpleisbetterthancomplex.com/tutorial/2017/02/18/how-to-create-user-sign-up-view.html), que mediante un method="POST" valida los datos del usuario y si no existe el usuario lo crea, si ya existe indica que el usuario ya existe.
@@ -39,7 +41,7 @@ Glosario:
 * Vista(views): es a donde nos lleva la app con sus funciones
 * Templates: es lo que la app nos va a mostrar
 
-# Correcciones 11/3
+## Correcciones 11/3
 
 * Se modificó la clase FormularioDeRegistro en formularios.py 
 1. Se definió clean_email con condicionante de que si email ya está registrado no se crea nuevo usuario sino que avisa que el usuario con ese email ya existe.
