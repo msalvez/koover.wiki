@@ -38,3 +38,14 @@ Glosario:
 * Modelos: son las apps (core, noticias, usuarios, y otras a desarrollar)
 * Vista(views): es a donde nos lleva la app con sus funciones
 * Templates: es lo que la app nos va a mostrar
+
+# Correcciones 11/3
+
+* Se modificó la clase FormularioDeRegistro en formularios.py 
+1. Se definió clean_email con condicionante de que si email ya está registrado no se crea nuevo usuario sino que avisa que el usuario con ese email ya existe.
+2. Se editaron labels de first_name, last_name y email para que su label quede en español.
+
+
+
+
+
