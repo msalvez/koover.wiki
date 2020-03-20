@@ -5,7 +5,12 @@
 
 Bienvenidos a la documentación de Koover, aquí encontraran todos los documentos relacionados al código de nuestra aplicación como cada una de las características del desarrollo de la misma.
 
-
+* ### Creación del ambiente.
+* ### Despliegue del proyecto.
+* ### Introducción al núcleo.
+* ### Apps, Modelos y Vistas.
+* ### Características exclusivas de la aplicación en entorno de pruebas. 
+ 
 ### Instrucciones para poder crearlo ###
 1- instalar anaconda.
 
