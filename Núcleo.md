@@ -11,7 +11,7 @@ Precisamente aquí en esta carpeta, es en donde colocaremos todos los ficheros q
 
 En esta carpeta también se almacenaran todos nuestros templates, los cuales consumen los datos proporcionados por los archivos de estilos y funciones dinámicas de Javascript. 
 
-A nivel de nuestras plantillas, tendremos las plantillas modularizadas a las que llamaremos Plantillas base. Estas son  plantilla.html, header-footer-log.html y header-footer-reg.html.
+A nivel de nuestros template, tendremos las plantillas modularizadas a las que llamaremos **Plantillas base**. Estas son  la plantilla.html, header-footer-log.html y header-footer-reg.html.
 
 Para que estas plantillas base puedan consumir los recursos de la carpeta **Static**, tiene que llamar o cargar esta carpeta y para poder hacerlo utilizamos un bloque de Django. 
 
@@ -28,6 +28,8 @@ Llamando posteriormente a los enlaces de manera dinámica hacia nuestras plantil
 # Vistas
 ### Archivo Views.py del Core
 
-El núcleo del sistema almacena todos nuestros templates y los archivos que dan sentido a la estructura del sitio pero estos posteriormente tienen que estar enlazados en la carpeta principal del proyecto, en nuestro caso esta carpeta es `KOOVER`, siendo servidos o llamados por URLs.py.
+El núcleo del sistema almacena todos nuestros templates y los archivos que dan sentido a la estructura del sitio pero estos posteriormente tienen que estar enlazados en la carpeta principal del proyecto, en nuestro caso esta carpeta es `KOOVER`, siendo servidos o llamados por el archivo URLs.py.
 
 Es por este motivo que desde nuestro archivo Views.py importamos shorecuts que luego declaramos, renderisamos y retornamos una vista, haciendo referencia a la url de la ubicación del archivo HTML.
+
+Asimilando esta lógica, podemos entender el proceso de desarrollo utilizado en este proyecto. Donde de manera implícita utilizamos un Modelo, que importa un Controlador y sirve una Vista (MODELO, VISTA, CONTROLADOR). 
