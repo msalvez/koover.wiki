@@ -1,5 +1,5 @@
 * [Instalación](https://github.com/msalvez/koover/wiki/Creaci%C3%B3n-del-ambiente)
 * [Conf. Inicial](https://github.com/msalvez/koover/wiki/Conf.-Inicial)
 * [Núcleo](https://github.com/msalvez/koover/wiki/N%C3%BAcleo)
-* [Bloques](https://github.com/msalvez/koover/wiki/3-Bloques)
+* [Bloques](https://github.com/msalvez/koover/wiki/Bloques)
 * [Apps](https://github.com/msalvez/koover/wiki/Clases,-Modelos-y-aplicaciones.)
