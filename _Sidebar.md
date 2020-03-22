@@ -2,4 +2,4 @@
 * [Conf. Inicial](https://github.com/msalvez/koover/wiki/Conf.-Inicial)
 * [Núcleo](https://github.com/msalvez/koover/wiki/N%C3%BAcleo)
 * [Bloques](https://github.com/msalvez/koover/wiki/Bloques)
-* [Apps](https://github.com/msalvez/koover/wiki/Clases,-Modelos-y-aplicaciones.)
+* [Apps,Class,Models](https://github.com/msalvez/koover/wiki/4-Clases,-Modelos-y-aplicaciones.)
