@@ -26,7 +26,7 @@ Llamando posteriormente a los enlaces de manera dinámica hacia nuestras plantil
 `{% static '...url del archivo ...'%}`
 
 # Vistas
-### Nuestro archivo Views.py del Core
+### Archivo Views.py del Core
 
 El núcleo del sistema almacena todos nuestros templates y los archivos que dan sentido a la estructura del sitio pero estos posteriormente tienen que estar enlazados en la carpeta principal del proyecto, en nuestro caso esta carpeta es `KOOVER`, siendo servidos o llamados por URLs.py.
 
