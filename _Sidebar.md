@@ -4,3 +4,4 @@
 * [Bloques](https://github.com/msalvez/koover/wiki/Bloques)
 * [Apps,Class,Models](https://github.com/msalvez/koover/wiki/4-Clases,-Modelos-y-aplicaciones.)
 * [App.Usuarios(V1)](https://github.com/msalvez/koover/wiki/Modelo-Usuarios)
+* [App.Registration](https://github.com/msalvez/koover/wiki/App.Registration)
