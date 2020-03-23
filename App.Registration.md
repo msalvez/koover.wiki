@@ -25,3 +25,36 @@ En el archivo donde establecemos los modelos, creamos la clase Profile donde se 
 Como también utilizamos señales para optimizar el funcionamiento de nuestra app, evitando que se creen usuarios sin perfiles ya que si esto ocurriera produciría una falla fatal en nuestra aplicación.
 
 También utilizamos una clase para optimizar las imágenes de los perfiles, creando una variable que almacena únicamente una foto por perfil borrando de manera definitiva las fotos anteriores. Permitiéndonos de esta manera optimizar espació en nuestra carpeta media.
+
+
+## Formulario Forms.py
+Aquí encontraremos el formulario para la creación del usuario que se basa en la importación de una función de Django que valida y genera formularios para este tipo de app (Login, Registro).
+
+También al formulario de registro le aplicamos una validación que nos determina si el email ya se encuentra registrado  como también si la contraseña cumple los requisitos de validación e imprimimos los textos de ayuda.
+
+## Los templates
+Siguiendo la lógica de Django tendremos la carpeta registratión que posee todas las plantillas para imprimir las vistas funcionales de cada una de las clases creadas en esta aplicación.
+
+Allí encontraremos a:
+
+`Login.html`
+
+`Registro.html`
+
+`profile_form.html`
+
+`perfil_email_form.html`
+
+`password_reset_form.html`
+
+`password_reset_done.html`
+
+`password_reset_confirm.html`
+
+`password_reset_complete.html`
+
+`password_change_form.html`
+
+`password_change_done.html`
+
+ 
